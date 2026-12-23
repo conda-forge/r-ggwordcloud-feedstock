@@ -3,7 +3,7 @@
 
 package:
   name: r-ggwordcloud
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f2853304b355c9764079d469ef91c8f9f9ebf311dc0819961a3c76a76706857e
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
